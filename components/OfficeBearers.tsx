@@ -35,7 +35,7 @@ function OfficeBearersRoster({ roster, full }: OfficeBearersRosterProps) {
         <SectionHeading heading={leadership.heading} id="ob-title" />
       )}
 
-      <div className="mb-[36px] grid grid-cols-[repeat(auto-fit,minmax(min(100%,380px),1fr))] gap-[20px]">
+      <div className="mb-[36px] grid grid-cols-[repeat(auto-fit,minmax(min(100%,380px),1fr))] gap-[16px]">
         {roster.leaders.map((person) => (
           <article
             className={`${styles.card} ${styles.cardHover} ${styles.reveal} flex items-start gap-[20px] border-t-4 border-t-navy p-[24px] [@media(width<=420px)]:flex-col [@media(width<=420px)]:gap-[12px]`}
@@ -92,7 +92,7 @@ function OfficeBearersRoster({ roster, full }: OfficeBearersRosterProps) {
                     <li className="flex flex-wrap items-center gap-[8px] wrap-anywhere">
                       <Icon name="mail" className="size-[16px] text-gold" />
                       <a
-                        className={styles.link}
+                        className={`${styles.link} text-[12px]`}
                         href={`mailto:${person.email}`}
                       >
                         {person.email}

@@ -49,7 +49,7 @@ export default function Constitution({ full = false }: ConstitutionProps) {
     constitution.editionSection.text.split(
       constitution.editionSection.emphasis,
     );
-
+    
   return (
     <>
       <section className={styles.section}>
