@@ -922,39 +922,73 @@
               "count": 5,
               "members": [
                 {
-                  "name": "",
+                  "name": "सरफराज हुसैन",
                   "role": "प्रान्तीय मुख्य सचेतक",
                   "positionNumber": 14,
-                  "district": "",
+                  "district": "फतेहपुर",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "शशिकान्त गौतम",
                   "role": "प्रान्तीय प्रवक्ता",
                   "positionNumber": 15,
-                  "district": "",
+                  "district": "हाथरस",
                   "phones": []
                 },
                 {
-                  "name": "",
-                  "role": "प्रान्तीय कार्यालय सचिव",
+                  "name": "विमल सक्सेना",
+                  "role": "प्रान्तीय कार्यालय प्रमुख",
                   "positionNumber": 16,
-                  "district": "",
+                  "district": "पीलीभीत",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "शशि भूषण तिवारी",
                   "role": "प्रान्तीय मीडिया प्रभारी",
                   "positionNumber": 17,
-                  "district": "",
+                  "district": "गौतमबुद्ध नगर",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "नरेन्द्र सिंह",
                   "role": "प्रान्तीय प्रचारक",
                   "positionNumber": 18,
-                  "district": "",
+                  "district": "मुजफ्फरनगर",
                   "phones": []
+                }
+              ],
+              "namedList": false
+            },
+            {
+              "id": "grp-varishth",
+              "title": "मनोनीत वरिष्ठ प्रतिनिधि",
+              "en": "Nominated Senior Representatives",
+              "count": 5,
+              "members": [
+                {
+                  "name": "वीरेश पाठक",
+                  "role": "प्रान्तीय वरिष्ठ प्रतिनिधि",
+                  "district": "मैनपुरी"
+                },
+                {
+                  "name": "संजय कुमार शर्मा",
+                  "role": "प्रान्तीय वरिष्ठ प्रतिनिधि",
+                  "district": "सहारनपुर"
+                },
+                {
+                  "name": "आशीष गुप्ता",
+                  "role": "प्रान्तीय वरिष्ठ प्रतिनिधि",
+                  "district": "लखनऊ"
+                },
+                {
+                  "name": "रामेन्द्र मिश्रा",
+                  "role": "प्रान्तीय वरिष्ठ प्रतिनिधि",
+                  "district": "रायबरेली"
+                },
+                {
+                  "name": "पीयूष साराभाई",
+                  "role": "प्रान्तीय वरिष्ठ प्रतिनिधि",
+                  "district": "अलीगढ़"
                 }
               ],
               "namedList": false
@@ -978,10 +1012,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "आशीष त्रिपाठी",
                   "role": "जोनल अध्यक्ष जोन द्वितीय",
                   "positionNumber": 20,
-                  "district": "",
+                  "district": "जौनपुर",
                   "phones": []
                 },
                 {
@@ -1021,10 +1055,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "के. सी. मिश्रा",
                   "role": "जोनल अध्यक्ष जोन षष्ठम",
                   "positionNumber": 24,
-                  "district": "",
+                  "district": "बहराइच",
                   "phones": []
                 }
               ],
@@ -1049,17 +1083,17 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "आशीष कुमार सिंह",
                   "role": "जोनल मंत्री जोन द्वितीय",
                   "positionNumber": 26,
-                  "district": "",
+                  "district": "चन्दौली",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "धर्मेन्द्र शर्मा",
                   "role": "जोनल मंत्री जोन तृतीय",
                   "positionNumber": 27,
-                  "district": "",
+                  "district": "कानपुर देहात",
                   "phones": []
                 },
                 {
@@ -1075,17 +1109,17 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "दौजीराम",
                   "role": "जोनल मंत्री जोन पंचम",
                   "positionNumber": 29,
-                  "district": "",
+                  "district": "मैनपुरी",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "मनीष अवस्थी",
                   "role": "जोनल मंत्री जोन षष्ठम",
                   "positionNumber": 30,
-                  "district": "",
+                  "district": "सीतापुर",
                   "phones": []
                 }
               ],
@@ -1110,10 +1144,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "अभय कुमार चौधरी",
                   "role": "मण्डल अध्यक्ष बस्ती",
                   "positionNumber": 32,
-                  "district": "",
+                  "district": "संत कबीर नगर",
                   "phones": []
                 },
                 {
@@ -1141,10 +1175,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "रामलाल",
                   "role": "मण्डल अध्यक्ष मिर्जापुर",
                   "positionNumber": 35,
-                  "district": "",
+                  "district": "सोनभद्र",
                   "phones": []
                 },
                 {
@@ -1262,24 +1296,24 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "सुरेन्द्र कुमार",
                   "role": "मण्डल अध्यक्ष देवीपाटन",
                   "positionNumber": 46,
-                  "district": "",
+                  "district": "गोंडा",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "अनुप गुप्ता",
                   "role": "मण्डल अध्यक्ष अयोध्या",
                   "positionNumber": 47,
-                  "district": "",
+                  "district": "सुल्तानपुर",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "अशोक कुमार श्रीवास्तव",
                   "role": "मण्डल अध्यक्ष लखनऊ",
                   "positionNumber": 48,
-                  "district": "",
+                  "district": "लखनऊ",
                   "phones": []
                 }
               ],
@@ -1329,10 +1363,10 @@
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "प्रमोद सिंह",
                   "role": "मण्डल मंत्री मिर्जापुर",
                   "positionNumber": 53,
-                  "district": "",
+                  "district": "भदोही",
                   "phones": []
                 },
                 {
@@ -1402,10 +1436,10 @@
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "कामनी शर्मा",
                   "role": "मण्डल मंत्री अलीगढ",
                   "positionNumber": 62,
-                  "district": "",
+                  "district": "अलीगढ़",
                   "phones": []
                 },
                 {
@@ -1416,24 +1450,24 @@
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "दुर्गेश कुमार मिश्रा",
                   "role": "मण्डल मंत्री देवीपाटन",
                   "positionNumber": 64,
-                  "district": "",
+                  "district": "श्रावस्ती",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "अंजनी कुमार",
                   "role": "मण्डल मंत्री अयोध्या",
                   "positionNumber": 65,
-                  "district": "",
+                  "district": "अयोध्या",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "मो. परवेज",
                   "role": "मण्डल मंत्री लखनऊ",
                   "positionNumber": 66,
-                  "district": "",
+                  "district": "हरदोई",
                   "phones": []
                 }
               ],
@@ -1446,73 +1480,73 @@
               "count": 11,
               "members": [
                 {
-                  "name": "",
+                  "name": "अयोध्या प्रसाद यादव",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 67,
-                  "district": "",
+                  "district": "झांसी",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "भरत जी कमल",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 68,
-                  "district": "",
+                  "district": "चित्रकूट",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "संजय कुमार भारतीय",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 69,
-                  "district": "",
+                  "district": "बलिया",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "अरविन्द यादव",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 70,
-                  "district": "",
+                  "district": "आजमगढ़",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "संदीप सिंह",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 71,
-                  "district": "",
+                  "district": "बांदा",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "राजीव कुमार",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 72,
-                  "district": "",
+                  "district": "अमरोहा",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "विश्वेश शुक्ला",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 73,
-                  "district": "",
+                  "district": "गोरखपुर",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "पवन सक्सेना",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 74,
-                  "district": "",
+                  "district": "रामपुर",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "संजय कुमार भारतीय",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 75,
-                  "district": "",
+                  "district": "गाजीपुर",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "वंशदीप शर्मा",
                   "role": "प्रान्तीय कार्यकारिणी सदस्य",
                   "positionNumber": 76,
-                  "district": "",
+                  "district": "आगरा",
                   "phones": []
                 },
                 {
@@ -1524,9 +1558,73 @@
                 }
               ],
               "namedList": false
+            },
+            {
+              "id": "grp-vishesh-amantrit",
+              "title": "मनोनीत विशेष आमंत्रित सदस्य",
+              "en": "Nominated Special Invitees",
+              "count": 11,
+              "members": [
+                {
+                  "name": "हृदेश कुमार गुप्ता",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "मथुरा"
+                },
+                {
+                  "name": "मनोज धर दूबे",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "महराजगंज"
+                },
+                {
+                  "name": "नागेश यादव",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "सम्भल"
+                },
+                {
+                  "name": "प्रशांत यादव",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "फिरोजाबाद"
+                },
+                {
+                  "name": "अरविन्द कुमार",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "फतेहपुर"
+                },
+                {
+                  "name": "देवेन्द्र प्रताप सिंह",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "बागपत"
+                },
+                {
+                  "name": "पंकज तिवारी",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "औरैया"
+                },
+                {
+                  "name": "सुधांशु शर्मा",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "बिजनौर"
+                },
+                {
+                  "name": "अनिल कुमार पटेल",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "महराजगंज"
+                },
+                {
+                  "name": "त्रिवेणी सहाय",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "बरेली"
+                },
+                {
+                  "name": "श्रवण कुमार यादव",
+                  "role": "प्रान्तीय विशेष आमंत्रित सदस्य",
+                  "district": "मुरादाबाद"
+                }
+              ],
+              "namedList": false
             }
           ],
-          "source": "स्रोत : दिनांक 12.09.2026 को लखनऊ में सम्पन्न अधिवेशन में निर्वाचित प्रान्तीय कार्यकारिणी के पदाधिकारीगण की सूची।",
+          "source": "स्रोत : 12 सितंबर 2026 को लखनऊ में सम्पन्न अधिवेशन की निर्वाचन सूची और 9 दिसंबर 2026 का मनोनयन संबंधी कार्यालय ज्ञाप।",
           "emptyTitle": "",
           "emptyText": ""
         }
@@ -3119,39 +3217,73 @@
               "count": 5,
               "members": [
                 {
-                  "name": "",
+                  "name": "Sarfaraz Hussain",
                   "role": "State Chief Whip",
                   "positionNumber": 14,
-                  "district": "",
+                  "district": "Fatehpur",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Shashikant Gautam",
                   "role": "State Spokesperson",
                   "positionNumber": 15,
-                  "district": "",
+                  "district": "Hathras",
                   "phones": []
                 },
                 {
-                  "name": "",
-                  "role": "State Office Secretary",
+                  "name": "Vimal Saxena",
+                  "role": "State Office Head",
                   "positionNumber": 16,
-                  "district": "",
+                  "district": "Pilibhit",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Shashi Bhushan Tiwari",
                   "role": "State Media In-charge",
                   "positionNumber": 17,
-                  "district": "",
+                  "district": "Gautam Buddha Nagar",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Narendra Singh",
                   "role": "State Publicity Secretary",
                   "positionNumber": 18,
-                  "district": "",
+                  "district": "Muzaffarnagar",
                   "phones": []
+                }
+              ],
+              "namedList": false
+            },
+            {
+              "id": "grp-varishth",
+              "title": "Nominated Senior Representatives",
+              "en": "Nominated Senior Representatives",
+              "count": 5,
+              "members": [
+                {
+                  "name": "Veeresh Pathak",
+                  "role": "State Senior Representative",
+                  "district": "Mainpuri"
+                },
+                {
+                  "name": "Sanjay Kumar Sharma",
+                  "role": "State Senior Representative",
+                  "district": "Saharanpur"
+                },
+                {
+                  "name": "Ashish Gupta",
+                  "role": "State Senior Representative",
+                  "district": "Lucknow"
+                },
+                {
+                  "name": "Ramendra Mishra",
+                  "role": "State Senior Representative",
+                  "district": "Raebareli"
+                },
+                {
+                  "name": "Piyush Sarabhai",
+                  "role": "State Senior Representative",
+                  "district": "Aligarh"
                 }
               ],
               "namedList": false
@@ -3175,10 +3307,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "Ashish Tripathi",
                   "role": "Zonal President, Zone II",
                   "positionNumber": 20,
-                  "district": "",
+                  "district": "Jaunpur",
                   "phones": []
                 },
                 {
@@ -3218,10 +3350,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "K. C. Mishra",
                   "role": "Zonal President, Zone VI",
                   "positionNumber": 24,
-                  "district": "",
+                  "district": "Bahraich",
                   "phones": []
                 }
               ],
@@ -3246,17 +3378,17 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "Ashish Kumar Singh",
                   "role": "Zonal Secretary, Zone II",
                   "positionNumber": 26,
-                  "district": "",
+                  "district": "Chandauli",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Dharmendra Sharma",
                   "role": "Zonal Secretary, Zone III",
                   "positionNumber": 27,
-                  "district": "",
+                  "district": "Kanpur Dehat",
                   "phones": []
                 },
                 {
@@ -3272,17 +3404,17 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "Daujiram",
                   "role": "Zonal Secretary, Zone V",
                   "positionNumber": 29,
-                  "district": "",
+                  "district": "Mainpuri",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Manish Awasthi",
                   "role": "Zonal Secretary, Zone VI",
                   "positionNumber": 30,
-                  "district": "",
+                  "district": "Sitapur",
                   "phones": []
                 }
               ],
@@ -3307,10 +3439,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "Abhay Kumar Chaudhary",
                   "role": "Divisional President, Basti",
                   "positionNumber": 32,
-                  "district": "",
+                  "district": "Sant Kabir Nagar",
                   "phones": []
                 },
                 {
@@ -3338,10 +3470,10 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "Ramlal",
                   "role": "Divisional President, Mirzapur",
                   "positionNumber": 35,
-                  "district": "",
+                  "district": "Sonbhadra",
                   "phones": []
                 },
                 {
@@ -3459,24 +3591,24 @@
                   ]
                 },
                 {
-                  "name": "",
+                  "name": "Surendra Kumar",
                   "role": "Divisional President, Devipatan",
                   "positionNumber": 46,
-                  "district": "",
+                  "district": "Gonda",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Anup Gupta",
                   "role": "Divisional President, Ayodhya",
                   "positionNumber": 47,
-                  "district": "",
+                  "district": "Sultanpur",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Ashok Kumar Srivastava",
                   "role": "Divisional President, Lucknow",
                   "positionNumber": 48,
-                  "district": "",
+                  "district": "Lucknow",
                   "phones": []
                 }
               ],
@@ -3526,10 +3658,10 @@
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Pramod Singh",
                   "role": "Divisional Secretary, Mirzapur",
                   "positionNumber": 53,
-                  "district": "",
+                  "district": "Bhadohi",
                   "phones": []
                 },
                 {
@@ -3599,10 +3731,10 @@
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Kamni Sharma",
                   "role": "Divisional Secretary, Aligarh",
                   "positionNumber": 62,
-                  "district": "",
+                  "district": "Aligarh",
                   "phones": []
                 },
                 {
@@ -3613,24 +3745,24 @@
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Durgesh Kumar Mishra",
                   "role": "Divisional Secretary, Devipatan",
                   "positionNumber": 64,
-                  "district": "",
+                  "district": "Shravasti",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Anjani Kumar",
                   "role": "Divisional Secretary, Ayodhya",
                   "positionNumber": 65,
-                  "district": "",
+                  "district": "Ayodhya",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Mohd. Parvez",
                   "role": "Divisional Secretary, Lucknow",
                   "positionNumber": 66,
-                  "district": "",
+                  "district": "Hardoi",
                   "phones": []
                 }
               ],
@@ -3643,73 +3775,73 @@
               "count": 11,
               "members": [
                 {
-                  "name": "",
+                  "name": "Ayodhya Prasad Yadav",
                   "role": "State Executive Member",
                   "positionNumber": 67,
-                  "district": "",
+                  "district": "Jhansi",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Bharat Ji Kamal",
                   "role": "State Executive Member",
                   "positionNumber": 68,
-                  "district": "",
+                  "district": "Chitrakoot",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Sanjay Kumar Bharatiya",
                   "role": "State Executive Member",
                   "positionNumber": 69,
-                  "district": "",
+                  "district": "Ballia",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Arvind Yadav",
                   "role": "State Executive Member",
                   "positionNumber": 70,
-                  "district": "",
+                  "district": "Azamgarh",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Sandeep Singh",
                   "role": "State Executive Member",
                   "positionNumber": 71,
-                  "district": "",
+                  "district": "Banda",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Rajeev Kumar",
                   "role": "State Executive Member",
                   "positionNumber": 72,
-                  "district": "",
+                  "district": "Amroha",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Vishvesh Shukla",
                   "role": "State Executive Member",
                   "positionNumber": 73,
-                  "district": "",
+                  "district": "Gorakhpur",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Pawan Saxena",
                   "role": "State Executive Member",
                   "positionNumber": 74,
-                  "district": "",
+                  "district": "Rampur",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Sanjay Kumar Bharatiya",
                   "role": "State Executive Member",
                   "positionNumber": 75,
-                  "district": "",
+                  "district": "Ghazipur",
                   "phones": []
                 },
                 {
-                  "name": "",
+                  "name": "Vanshdeep Sharma",
                   "role": "State Executive Member",
                   "positionNumber": 76,
-                  "district": "",
+                  "district": "Agra",
                   "phones": []
                 },
                 {
@@ -3721,9 +3853,73 @@
                 }
               ],
               "namedList": false
+            },
+            {
+              "id": "grp-vishesh-amantrit",
+              "title": "Nominated Special Invitees",
+              "en": "Nominated Special Invitees",
+              "count": 11,
+              "members": [
+                {
+                  "name": "Hridesh Kumar Gupta",
+                  "role": "State Special Invitee",
+                  "district": "Mathura"
+                },
+                {
+                  "name": "Manoj Dhar Dubey",
+                  "role": "State Special Invitee",
+                  "district": "Maharajganj"
+                },
+                {
+                  "name": "Nagesh Yadav",
+                  "role": "State Special Invitee",
+                  "district": "Sambhal"
+                },
+                {
+                  "name": "Prashant Yadav",
+                  "role": "State Special Invitee",
+                  "district": "Firozabad"
+                },
+                {
+                  "name": "Arvind Kumar",
+                  "role": "State Special Invitee",
+                  "district": "Fatehpur"
+                },
+                {
+                  "name": "Devendra Pratap Singh",
+                  "role": "State Special Invitee",
+                  "district": "Baghpat"
+                },
+                {
+                  "name": "Pankaj Tiwari",
+                  "role": "State Special Invitee",
+                  "district": "Auraiya"
+                },
+                {
+                  "name": "Sudhanshu Sharma",
+                  "role": "State Special Invitee",
+                  "district": "Bijnor"
+                },
+                {
+                  "name": "Anil Kumar Patel",
+                  "role": "State Special Invitee",
+                  "district": "Maharajganj"
+                },
+                {
+                  "name": "Triveni Sahay",
+                  "role": "State Special Invitee",
+                  "district": "Bareilly"
+                },
+                {
+                  "name": "Shravan Kumar Yadav",
+                  "role": "State Special Invitee",
+                  "district": "Moradabad"
+                }
+              ],
+              "namedList": false
             }
           ],
-          "source": "Source: list of state executive office bearers elected at the convention held in Lucknow on 12 September 2026.",
+          "source": "Source: election results from the Lucknow convention on 12 September 2026 and the nomination memorandum dated 9 December 2026.",
           "emptyTitle": "",
           "emptyText": ""
         }
